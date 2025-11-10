@@ -1,0 +1,22 @@
+@import'nav.css';
+@import'hero.css';
+@import'section.css';
+@import'section1.css';
+@import'section2.css';
+@import'section3.css';
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+ 
+    
+  
+  
+
+ html body{
+    
+   height: 100vh;
+    background-color: darkslateblue;
+   
+ }

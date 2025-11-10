@@ -1,0 +1,29 @@
+.About{
+    height: 100vh;
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    color:#fff;
+    padding: 12px 24px;
+    gap: 10px;
+   background-color:darkslateblue; 
+
+
+}
+h3 {
+    color: blueviolet;
+    font-size: 40px;
+}
+p{
+     font-size: 20px
+}
+
+
+image{
+     margin-right: 0px;
+    width: 200px;
+    height: 100px;
+}

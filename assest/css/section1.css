@@ -1,0 +1,17 @@
+.Skils{
+
+    height: 100vh;
+
+    background-color: #fff;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+
+    
+}
+#amge{
+padding: 50px ;
+width: 500px;
+height: 400px;
+
+}

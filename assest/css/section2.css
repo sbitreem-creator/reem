@@ -1,0 +1,20 @@
+.progect{
+ height: 100vh;
+ display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: row;
+gap: 30px;
+}
+img{
+
+padding: 50px ;
+width:300px;
+height: 400px;
+box-shadow: 1px 1px 20px #fff;
+}
+@media(max-width:600px) {
+#imag{
+        flex-wrap: wrap;
+    }
+}
